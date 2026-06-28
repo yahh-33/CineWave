@@ -1,0 +1,140 @@
+/* ==========================================
+   CineWave Contact Page
+========================================== */
+
+.contact-container {
+  min-height: 100vh;
+  padding: 80px 8%;
+
+  background:
+    linear-gradient(
+      135deg,
+      #0f172a 0%,
+      #172554 50%,
+      #1e3a8a 100%
+    );
+
+  color: white;
+}
+
+/* Header */
+
+.contact-header {
+  text-align: center;
+  margin-bottom: 60px;
+}
+
+.contact-header h1 {
+  font-size: 3rem;
+  font-weight: 800;
+  margin-bottom: 15px;
+}
+
+.contact-header p {
+  color: #cbd5e1;
+  font-size: 1.1rem;
+  max-width: 650px;
+  margin: auto;
+}
+
+/* Main Layout */
+
+.contact-wrapper {
+  display: grid;
+  grid-template-columns: 1fr 1.2fr;
+  gap: 40px;
+  align-items: start;
+}
+
+/* Contact Information Card */
+
+.contact-info {
+  background: rgba(30, 41, 59, 0.9);
+
+  border: 1px solid rgba(255,255,255,0.08);
+
+  border-radius: 20px;
+
+  padding: 35px;
+
+  backdrop-filter: blur(12px);
+
+  box-shadow:
+    0 10px 30px rgba(0,0,0,0.25);
+}
+
+.contact-info h2 {
+  color: #60a5fa;
+  margin-bottom: 25px;
+  font-size: 2rem;
+}
+
+.contact-info p {
+  color: #cbd5e1;
+  margin-bottom: 18px;
+  font-size: 1rem;
+  line-height: 1.8;
+}
+
+.contact-info strong {
+  color: white;
+}
+
+/* Form Section */
+
+app-form {
+  display: block;
+  width: 100%;
+}
+
+/* Optional Decorative Line */
+
+.contact-info::after {
+  content: "";
+  display: block;
+  width: 80px;
+  height: 4px;
+  margin-top: 25px;
+
+  background: linear-gradient(
+    90deg,
+    #2563eb,
+    #60a5fa
+  );
+
+  border-radius: 20px;
+}
+
+/* Responsive */
+
+@media (max-width: 992px) {
+
+  .contact-wrapper {
+    grid-template-columns: 1fr;
+  }
+
+  .contact-header h1 {
+    font-size: 2.3rem;
+  }
+
+}
+
+@media (max-width: 768px) {
+
+  .contact-container {
+    padding: 50px 20px;
+  }
+
+  .contact-header h1 {
+    font-size: 2rem;
+  }
+
+  .contact-header p {
+    font-size: 1rem;
+  }
+
+  .contact-info {
+    padding: 25px;
+  }
+
+}

@@ -1,0 +1,34 @@
+<div class="card h-100">
+
+  <img
+    [src]="movieData.poster_path"
+    class="card-img-top"
+    [alt]="movieData.original_title"
+  >
+
+  <div class="card-body">
+
+    <h5 class="card-title">
+      {{ movieData.original_title }}
+    </h5>
+
+    <p class="card-text">
+      Release Date: {{ movieData.release_date }}
+    </p>
+
+    <p class="card-text">
+      ⭐ Rating: {{ movieData.vote_average }} / 10
+    </p>
+
+    <p class="card-text">
+      🔥 Popularity: {{ movieData.popularity }}
+    </p>
+
+   
+    <button class="btn btn-primary" (click)="goToDetails()">
+  View Details
+</button>
+
+  </div>
+
+</div>

@@ -1,0 +1,49 @@
+<footer class="footer">
+  <div class="footer-container">
+    
+    <div class="footer-sections">
+      <!-- About / Brand Section -->
+      <div class="footer-about">
+        <a routerLink="/" class="logo">
+          <span class="logo-highlight">Cine</span>Wave
+        </a>
+        <p>Explore movies and TV shows. Powered by free public online API data.</p>
+      </div>
+
+      <!-- Links Column 1 -->
+      <div class="footer-column">
+        <h4>Navigation</h4>
+        <ul>
+          <li><a routerLink="/">Home</a></li>
+          <li><a routerLink="/movies">Movies</a></li>
+          <li><a routerLink="/tv-shows">TV Shows</a></li>
+        </ul>
+      </div>
+
+      <!-- Links Column 2 -->
+      <div class="footer-column">
+        <h4>Genres</h4>
+        <ul>
+          <li><a routerLink="/movies" [queryParams]="{genre: 'action'}">Action</a></li>
+          <li><a routerLink="/movies" [queryParams]="{genre: 'comedy'}">Comedy</a></li>
+          <li><a routerLink="/movies" [queryParams]="{genre: 'sci-fi'}">Sci-Fi</a></li>
+        </ul>
+      </div>
+
+      <!-- Links Column 3 -->
+      <div class="footer-column">
+        <h4>Legal</h4>
+        <ul>
+          <li><a routerLink="/privacy">Privacy Policy</a></li>
+          <li><a routerLink="/terms">Terms of Service</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- Bottom copyrights bar -->
+    <div class="footer-bottom">
+      <p>&copy; 2026 CineWave. All rights reserved.</p>
+    </div>
+
+  </div>
+</footer>

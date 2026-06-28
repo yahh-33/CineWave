@@ -1,1 +1,135 @@
-/* You can add global styles to this file, and also import other style files */
+/* ==========================================
+   CineWave Global Theme
+========================================== */
+
+:root {
+
+  /* Backgrounds */
+  --bg-primary: #0b1120;
+  --bg-secondary: #111827;
+  --bg-card: #1e293b;
+
+  /* Brand Colors */
+  --primary: #2563eb;
+  --primary-light: #60a5fa;
+  --primary-hover: #93c5fd;
+
+  /* Text */
+  --text-primary: #ffffff;
+  --text-secondary: #cbd5e1;
+  --text-muted: #94a3b8;
+
+  /* Borders */
+  --border-color: rgba(255,255,255,0.08);
+
+  /* Shadows */
+  --shadow:
+    0 10px 25px rgba(0,0,0,0.25);
+
+  /* Gradient */
+  --gradient-primary:
+    linear-gradient(
+      135deg,
+      #0f172a 0%,
+      #172554 50%,
+      #1e3a8a 100%
+    );
+}
+
+/* Reset */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Body */
+
+html,
+body {
+  min-height: 100%;
+  overflow-x: hidden;
+}
+
+body {
+  background: var(--bg-primary);
+  color: var(--text-primary);
+  font-family: "Poppins", sans-serif;
+}
+
+/* Links */
+
+a {
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+/* Sections */
+
+.section {
+  padding: 80px 0;
+}
+
+/* Headings */
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-weight: 700;
+}
+
+p {
+  color: var(--text-secondary);
+  line-height: 1.7;
+}
+
+/* Scrollbar */
+
+::-webkit-scrollbar {
+  width: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: #111827;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #2563eb;
+  border-radius: 20px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #60a5fa;
+}
+
+/* Reusable Section Title */
+
+.section-title {
+  font-size: 2.5rem;
+  font-weight: 700;
+  margin-bottom: 3rem;
+  text-align: center;
+}
+
+.section-title span {
+  color: var(--primary-light);
+}
+
+/* Reusable Cards */
+
+.card-theme {
+  background: var(--bg-card);
+  border: 1px solid var(--border-color);
+  border-radius: 16px;
+  overflow: hidden;
+  transition: 0.3s;
+}
+
+.card-theme:hover {
+  transform: translateY(-5px);
+  box-shadow: var(--shadow);
+}

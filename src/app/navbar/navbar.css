@@ -1,0 +1,217 @@
+/* ==========================================
+   CineWave Navbar
+   Dark Navy Premium Theme
+========================================== */
+
+.cinewave-navbar {
+  background: linear-gradient(
+    135deg,
+    #020617 0%,
+    #08142e 35%,
+    #0b1f4d 70%,
+    #102a6b 100%
+  );
+
+  padding: 15px 40px;
+
+  border-bottom: 1px solid rgba(255,255,255,0.06);
+
+  box-shadow:
+    0 8px 30px rgba(0,0,0,0.4);
+
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+/* ==========================================
+   Logo
+========================================== */
+
+.logo {
+  font-size: 2rem;
+  font-weight: 800;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+
+  color: #7dd3fc !important;
+
+  transition: all 0.3s ease;
+}
+
+.logo:hover {
+  color: #bae6fd !important;
+  transform: scale(1.03);
+}
+
+/* ==========================================
+   Navigation
+========================================== */
+
+.navbar-nav {
+  gap: 25px;
+}
+
+.nav-link {
+  color: rgba(255,255,255,0.85) !important;
+  font-weight: 500;
+  font-size: 1rem;
+
+  position: relative;
+
+  transition: all 0.3s ease;
+}
+
+.nav-link:hover {
+  color: #7dd3fc !important;
+}
+
+/* Animated Underline */
+
+.nav-link::after {
+  content: "";
+
+  position: absolute;
+
+  left: 0;
+  bottom: -6px;
+
+  width: 0;
+  height: 2px;
+
+  background: #7dd3fc;
+
+  transition: width 0.3s ease;
+}
+
+.nav-link:hover::after,
+.nav-link.active::after {
+  width: 100%;
+}
+
+/* ==========================================
+   Search Form
+========================================== */
+
+.search-form {
+  gap: 12px;
+}
+
+.search-input {
+  width: 280px;
+
+  background: rgba(255,255,255,0.08);
+
+  border: 1px solid rgba(255,255,255,0.1);
+
+  color: white;
+
+  border-radius: 10px;
+
+  padding: 10px 15px;
+
+  transition: all 0.3s ease;
+}
+
+.search-input::placeholder {
+  color: rgba(255,255,255,0.55);
+}
+
+.search-input:focus {
+  background: rgba(255,255,255,0.12);
+
+  color: white;
+
+  border-color: #7dd3fc;
+
+  box-shadow:
+    0 0 15px rgba(125,211,252,0.35);
+
+  outline: none;
+}
+
+/* ==========================================
+   Search Button
+========================================== */
+
+.search-btn {
+  background: linear-gradient(
+    135deg,
+    #1d4ed8,
+    #2563eb
+  );
+
+  color: white;
+
+  border: none;
+
+  border-radius: 10px;
+
+  padding: 10px 22px;
+
+  font-weight: 600;
+
+  transition: all 0.3s ease;
+}
+
+.search-btn:hover {
+  background: linear-gradient(
+    135deg,
+    #2563eb,
+    #3b82f6
+  );
+
+  transform: translateY(-2px);
+
+  box-shadow:
+    0 8px 20px rgba(37,99,235,0.35);
+}
+
+/* ==========================================
+   Mobile Toggle
+========================================== */
+
+.navbar-toggler {
+  border: 1px solid rgba(255,255,255,0.15);
+}
+
+.navbar-toggler:focus {
+  box-shadow: none;
+}
+
+.navbar-toggler-icon {
+  filter: invert(1);
+}
+
+/* ==========================================
+   Responsive
+========================================== */
+
+@media (max-width: 991px) {
+
+  .cinewave-navbar {
+    padding: 15px 20px;
+  }
+
+  .navbar-nav {
+    margin: 25px 0;
+    text-align: center;
+    gap: 15px;
+  }
+
+  .search-form {
+    width: 100%;
+    margin-top: 15px;
+  }
+
+  .search-input {
+    width: 100%;
+  }
+
+  .search-btn {
+    width: 100%;
+  }
+}

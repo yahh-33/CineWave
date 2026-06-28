@@ -1,0 +1,59 @@
+.discover-section {
+  padding: 80px 8%;
+  background: #0b1120;
+}
+
+.discover-header {
+  text-align: center;
+  margin-bottom: 60px;
+}
+
+.discover-header h2 {
+  font-size: 2.8rem;
+  font-weight: 700;
+  color: white;
+}
+
+.discover-header p {
+  color: #94a3b8;
+  font-size: 1.1rem;
+  margin-top: 10px;
+}
+
+.discover-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 30px;
+}
+
+.discover-card {
+  background: rgba(30, 41, 59, 0.8);
+  border: 1px solid rgba(255,255,255,0.08);
+  border-radius: 20px;
+  padding: 35px;
+
+  transition: 0.3s ease;
+}
+
+.discover-card:hover {
+  transform: translateY(-6px);
+  border-color: rgba(96,165,250,0.5);
+
+  box-shadow:
+    0 10px 30px rgba(37,99,235,0.15);
+}
+
+.discover-card h3 {
+  color: #60a5fa;
+  margin-bottom: 15px;
+}
+
+.discover-card p {
+  color: #cbd5e1;
+}
+
+@media (max-width: 992px) {
+  .discover-grid {
+    grid-template-columns: 1fr;
+  }
+}
